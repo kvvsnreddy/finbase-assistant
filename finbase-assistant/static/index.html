@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FinBase Support</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f6f4;--card:#fff;--ink:#14241d;--a:#0b6b4a;--line:#d5ded9}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1613;--card:#18221d;--ink:#e6efe9;--a:#4cc79a;--line:#2b3a33}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui}main{max-width:720px;margin:auto;padding:16px 16px 100px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;white-space:pre-wrap}
+.u{margin-left:15%;border-color:var(--a)}button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:4px;cursor:pointer}
+form{position:fixed;bottom:0;left:0;right:0;display:flex;padding:12px;background:var(--bg);max-width:720px;margin:auto}input{flex:1;font:inherit;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+details{font-size:14px;margin-top:8px}summary{cursor:pointer;color:var(--a)}
+</style><main id="root"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script>
+const h=React.createElement,{useState}=React,newId=()=>Math.random().toString(36).slice(2);
+const Q=["What is the minimum FD deposit?","How long does a failed UPI reversal take?","What are the personal loan foreclosure charges?","Which documents are accepted for KYC?"];
+function App(){
+const [msgs,set]=useState([]),[text,setText]=useState(""),[busy,setBusy]=useState(false),[id,setId]=useState(newId);
+async function ask(q){if(!q.trim()||busy)return;set(m=>[...m,{user:true,answer:q}]);setText("");setBusy(true);
+try{const r=await fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q,conversation_id:id})});
+if(!r.ok)throw 0;const d=await r.json();set(m=>[...m,d])}catch(e){set(m=>[...m,{answer:"Something went wrong. Please try again."}])}setBusy(false)}
+return h(React.Fragment,null,h("h1",null,"FinBase Support"),h("p",null,"Ask about deposits, UPI, cards, savings, loans or KYC."),
+Q.map(q=>h("button",{key:q,onClick:()=>ask(q)},q)),h("button",{onClick:()=>{set([]);setId(newId())}},"New chat"),
+msgs.map((m,i)=>h("div",{key:i,className:"m"+(m.user?" u":"")},m.answer,(m.sources||[]).map(s=>h("details",{key:s.id},h("summary",null,`[${s.id}] ${s.document}, page ${s.page}: ${s.section}`),s.excerpt)))),
+busy&&h("p",null,"Searching the policies…"),
+h("form",{onSubmit:e=>{e.preventDefault();ask(text)}},h("input",{value:text,onChange:e=>setText(e.target.value),placeholder:"Ask your question","aria-label":"Question",maxLength:500}),h("button",null,"Send")))}
+ReactDOM.createRoot(document.getElementById("root")).render(h(App));
+</script></html>

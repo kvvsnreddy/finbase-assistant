@@ -1,0 +1,215 @@
+{
+  "summary": {
+    "mode": "bm25",
+    "llm": false,
+    "questions": 20,
+    "hit@4": 0.824,
+    "mrr": 0.794,
+    "precision@4": 0.75,
+    "citation_accuracy": 1.0,
+    "answer_contains_value": 0.765,
+    "abstention_accuracy": 1.0
+  },
+  "rows": [
+    {
+      "question": "What is the minimum fixed deposit amount?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nFixed Deposits | Q009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product \nQ009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9)\nUnder Section 1, the maximum deposit amount per single booking is ₹50,00,000 (50 Lakhs). [Reference Wealth Guidelines: Clause\nWLTH-POL-009].\n• Instrument Category: Product code WLT-CAT-02.\n• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0009.\n• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.\n• Verification reference: Form 26AS integration and quarterly statement synchronization.",
+      "rr": 0,
+      "precision": 0.0,
+      "cited": true,
+      "has_value": false
+    },
+    {
+      "question": "What is the smallest amount to open an FD?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nFixed Deposits | Section 2: Premature Liquidation and Penalties\nSection 2: Premature Liquidation and Penalties\n• Premature Withdrawal Permitted: Customers may break or liquidate their Fixed Deposit at any time through the FinBase App.\n• Premature Penalty: A penalty of 1.00% is deducted from the contracted interest rate applicable for the period the FD actually\nremained open.\n• 7-Day Minimum Holding Rule: If a Fixed Deposit is closed prematurely within 7 days from the booking date, zero interest is payable\nunder RBI regulations.",
+      "rr": 0,
+      "precision": 0.0,
+      "cited": true,
+      "has_value": false
+    },
+    {
+      "question": "How much extra interest do senior citizens get?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nFixed Deposits | Q001: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth pro\nQ001: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth product query 1)\nUnder Section 1, senior citizens (aged 60 and above) receive an extra 0.50% p.a. over the regular rate of 7.50% p.a., earning an effective\nrate of 8.00% p.a. on a 1 to 2-year FD. [Reference Wealth Guidelines: Clause WLTH-POL-001].\n• Instrument Category: Product code WLT-CAT-02.\n• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0001.\n• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.\n• Verification reference: Form 26AS integration and quarterly statement synchronization.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "What is the maximum deposit per FD booking?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nFixed Deposits | Q009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product \nQ009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9)\nUnder Section 1, the maximum deposit amount per single booking is ₹50,00,000 (50 Lakhs). [Reference Wealth Guidelines: Clause\nWLTH-POL-009].\n• Instrument Category: Product code WLT-CAT-02.\n• Risk-o-meter Rating: Calibrated under SEBI Risk Guidelines WLTH-SEBI-0009.\n• Tax implication: Subject to Income Tax Act Section 194A / Capital Gains Rules.\n• Verification reference: Form 26AS integration and quarterly statement synchronization.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "How long does UPI auto-reversal take?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nUPI & Payments | Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)\nSection 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)\nWhen money is debited from a customer's account but the transaction fails or the beneficiary does not receive the credit:\n• Mandatory Auto-Reversal TAT: Under RBI and NPCI Harmonization of TAT guidelines, failed transactions must be automatically\nreversed and credited back to the customer's account within T+2 business days (where T is the transaction date).\n• Delayed Reversal Compensation:\n• If the reversal takes longer than T+2 business days, FinBase compensates the customer ₹100 per calendar day of delay.\n• Compensation is calculated from the expiry of the T+2 window until the exact credit date, deposited directly into the customer's account\nwithout requiring any manual claim submission.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "What compensation applies if a UPI refund is delayed?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nUPI & Payments | Q002: What compensation is payable if my failed transaction refund is delayed? (Payment in\nQ002: What compensation is payable if my failed transaction refund is delayed? (Payment incident case 2)\nUnder Section 2, if the auto-reversal exceeds T+2 business days, FinBase compensates you ₹100 per calendar day of delay directly into\nyour account. [Reference Payments SOP Section: Clause PAY-SOP-002].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 3.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0002.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "What does response code U69 mean?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nUPI & Payments | Q008: Why did my UPI payment fail with response code U69? (Payment incident case 8)\nQ008: Why did my UPI payment fail with response code U69? (Payment incident case 8)\nResponse code U69 indicates a temporary network timeout between the switch and the beneficiary bank. Auto-reversal initiates within T+2\ndays if debited. [Reference Payments SOP Section: Clause PAY-SOP-008].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 4.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0008.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "My money was debited but the payment failed, when is it returned?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nUPI & Payments | Q001: My UPI transaction failed but money was deducted. When will I receive a refund? (Pay\nQ001: My UPI transaction failed but money was deducted. When will I receive a refund? (Payment incident case\n1)\nUnder Section 2, failed UPI debits are automatically credited back within T+2 business days under RBI and NPCI guidelines. [Reference\nPayments SOP Section: Clause PAY-SOP-001].\n• Switch Route: NPCI UPI 2.0 Central Clearing Switch node 2.\n• Reconciliation code: Auto-reconciled under batch job PAY-REC-0001.\n• Verification reference: NPCI Universal Transaction Reference (UTR) 12-digit key.\n• Dispute turnaround time: 48 business hours.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "What cashback does the card give on retail transactions?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nCredit Cards | Section 1: Introduction and Card Tiers Overview\nSection 1: Introduction and Card Tiers Overview\nFinBase issues credit cards on the Visa and RuPay payment networks. This handbook outlines the contractual terms, charges, credit limits,\ngrace periods, and reward structures governing all card variants.\n1.1 FinBase Neo Credit Card (Lifetime Free)\n• Joining & Renewal Fee: Lifetime Free (Zero joining fee, Zero annual fee forever).\n• Rewards & Cashback: Flat 1.0% unlimited cashback on all eligible retail POS and online e-commerce transactions.\n• Exclusions: Fuel purchases, wallet reload transactions, cash withdrawals, and government utility payments do not earn cashback.\n• Airport Lounge Access: No complimentary airport lounge access is included on the Neo tier.\n• Foreign Currency Markup: 3.50% on all cross-border and foreign currency transactions.\n1.2 FinBase Luxe Credit Card (Lifestyle & Travel)\n• Joining & Annual Fee: ₹999 + 18% GST.",
+      "rr": 1.0,
+      "precision": 0.5,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "What is the cashback on online e-commerce transactions?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nCredit Cards | Section 1: Introduction and Card Tiers Overview\nSection 1: Introduction and Card Tiers Overview\nFinBase issues credit cards on the Visa and RuPay payment networks. This handbook outlines the contractual terms, charges, credit limits,\ngrace periods, and reward structures governing all card variants.\n1.1 FinBase Neo Credit Card (Lifetime Free)\n• Joining & Renewal Fee: Lifetime Free (Zero joining fee, Zero annual fee forever).\n• Rewards & Cashback: Flat 1.0% unlimited cashback on all eligible retail POS and online e-commerce transactions.\n• Exclusions: Fuel purchases, wallet reload transactions, cash withdrawals, and government utility payments do not earn cashback.\n• Airport Lounge Access: No complimentary airport lounge access is included on the Neo tier.\n• Foreign Currency Markup: 3.50% on all cross-border and foreign currency transactions.\n1.2 FinBase Luxe Credit Card (Lifestyle & Travel)\n• Joining & Annual Fee: ₹999 + 18% GST.",
+      "rr": 0.5,
+      "precision": 0.25,
+      "cited": true,
+      "has_value": false
+    },
+    {
+      "question": "Is the savings account zero balance?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nSavings Accounts | Section 1: Account Features and Minimum Balance Terms\nSection 1: Account Features and Minimum Balance Terms\n• Zero Minimum Balance: The FinBase Digital Savings Account operates on a 100% zero-balance structure. There is no Minimum\nAverage Balance (MAB) requirement.\n• Zero Penalty: Customers face zero penalty fees or account maintenance charges for maintaining a low or zero balance.\n• Account Opening: Paperless digital onboarding via Aadhaar OTP and Video KYC in under 5 minutes.\n• Virtual Debit Card: Instant free virtual RuPay/Visa Platinum debit card issued upon account creation.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "Is there a penalty for not maintaining minimum average balance?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nSavings Accounts | Section 1: Account Features and Minimum Balance Terms\nSection 1: Account Features and Minimum Balance Terms\n• Zero Minimum Balance: The FinBase Digital Savings Account operates on a 100% zero-balance structure. There is no Minimum\nAverage Balance (MAB) requirement.\n• Zero Penalty: Customers face zero penalty fees or account maintenance charges for maintaining a low or zero balance.\n• Account Opening: Paperless digital onboarding via Aadhaar OTP and Video KYC in under 5 minutes.\n• Virtual Debit Card: Instant free virtual RuPay/Visa Platinum debit card issued upon account creation.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "What is the foreclosure charge before 24 months?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nPersonal Loans | Q001: What is the foreclosure charge if I close my personal loan in 18 months? (Operationa\nQ001: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 1)\nAccording to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure\ncharge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-001].\n• Applicability: All retail borrowers under loan tier code PL-02.\n• Verification note: Checked automatically via core lending system rule PL-VAL-0001.\n• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.\n• Escalation SLA: 24 business hours for credit review.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "What is the foreclosure charge after 24 months?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nPersonal Loans | Q001: What is the foreclosure charge if I close my personal loan in 18 months? (Operationa\nQ001: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 1)\nAccording to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure\ncharge is 3% of the outstanding principal balance plus 18% GST. [Reference Policy Section: Clause PL-REG-001].\n• Applicability: All retail borrowers under loan tier code PL-02.\n• Verification note: Checked automatically via core lending system rule PL-VAL-0001.\n• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.\n• Escalation SLA: 24 business hours for credit review.",
+      "rr": 0,
+      "precision": 0.0,
+      "cited": true,
+      "has_value": false
+    },
+    {
+      "question": "What is the personal loan processing fee?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nPersonal Loans | Q010: What processing fee is charged on loan approval? (Operational case 10)\nQ010: What processing fee is charged on loan approval? (Operational case 10)\nUnder Section 4.2, the processing fee is 1.5% of the sanctioned loan amount + 18% GST (minimum ₹1,000, maximum ₹15,000).\n[Reference Policy Section: Clause PL-REG-010].\n• Applicability: All retail borrowers under loan tier code PL-03.\n• Verification note: Checked automatically via core lending system rule PL-VAL-0010.\n• Exception criteria: Any deviation requires approval from Risk Level 2 Underwriting Manager.\n• Escalation SLA: 24 business hours for credit review.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "Which documents are accepted for KYC?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nKYC & Security | Section 2: Officially Valid Documents (OVD) Accepted\nSection 2: Officially Valid Documents (OVD) Accepted\nIn accordance with RBI Master Directions on KYC, FinBase accepts the following 5 Officially Valid Documents for identity and address\nverification:\n1. Aadhaar Card (Via UIDAI DigiLocker OTP or masked paper e-Aadhaar).\n2. PAN Card (Mandatory for credit cards, personal loans, and deposits exceeding ₹50,000).\n3. Indian Passport (Must be valid and unexpired).\n4. Driving License (Smart card or verifiable DigiLocker document).\n5. Voter ID Card (Issued by the Election Commission of India).",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "What is needed for Video KYC?",
+      "answerable": true,
+      "abstained": false,
+      "answer": "Most relevant policy passage (no LLM key set):\nKYC & Security | Section 3: Video KYC Process, Timings, and Prerequisites\nSection 3: Video KYC Process, Timings, and Prerequisites\n• Operating Hours: Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (closed on national\nholidays).\n• Prerequisites for the Customer:\n• Original physical PAN card in hand (laminated original card; screenshots or photocopies are strictly rejected).\n• A blank white sheet of paper and a black or blue pen for live on-camera signature capture.\n• High-speed internet connection and active smartphone/laptop camera and microphone.\n• Device geolocation (GPS) must be enabled to verify physical presence within India during the video session.",
+      "rr": 1.0,
+      "precision": 1.0,
+      "cited": true,
+      "has_value": true
+    },
+    {
+      "question": "Does FinBase offer a 30-year home loan?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "I couldn't find that in the FinBase knowledge base. Please contact FinBase customer support.",
+      "rr": 0,
+      "precision": 0.0,
+      "cited": false,
+      "has_value": true
+    },
+    {
+      "question": "What is the weather in Mumbai today?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "I couldn't find that in the FinBase knowledge base. Please contact FinBase customer support.",
+      "rr": 0,
+      "precision": 0.0,
+      "cited": false,
+      "has_value": true
+    },
+    {
+      "question": "Can I buy Bitcoin through FinBase?",
+      "answerable": false,
+      "abstained": true,
+      "answer": "I couldn't find that in the FinBase knowledge base. Please contact FinBase customer support.",
+      "rr": 0,
+      "precision": 0.0,
+      "cited": false,
+      "has_value": true
+    }
+  ]
+}

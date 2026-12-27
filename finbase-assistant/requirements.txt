@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pdfplumber
+rank-bm25
+chromadb
+sentence-transformers
+google-genai
+python-dotenv
+pytest
